@@ -1,0 +1,7 @@
+There are 3 types elements in html.
+
+block element: takes up the entire line by default. Example: <p>
+
+inline-block element: only takes up as much space as needed. Example: <img>
+
+inline element: appears within a line of text Example: <strong>

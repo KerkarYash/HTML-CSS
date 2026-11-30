@@ -1,0 +1,83 @@
+.search-btn{
+  padding:10px 15px;
+  border-radius: 5px;
+  border: none;
+  border: 1px solid grey;
+}
+
+.search-btn:focus{
+  outline:none;
+}
+
+.google-search{
+  margin-top: 20px;
+  width:450px;
+  padding:15px;
+  border-radius:25px;
+  border: none;
+  font-weight: bold;
+  color: grey;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.15)
+}
+
+.google-search:focus{
+  outline: none;
+}
+
+.linkedin-signup{
+  margin-bottom: 20px;
+}
+
+.linkedin-signup p{
+  color: grey;
+}
+
+.linkedin-signup input{
+  border: 2px solid black;
+  padding:7px 14px;
+  width: 250px;
+  border-radius: 5px;
+}
+
+.linkedin-signup button{
+  background-color: rgb(10, 102, 194);
+  color:white;
+  padding: 10px 20px; 
+  width: 240px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.profile-pic{
+  width: 50px; 
+  height: 50px; 
+  border:1px solid black;
+  border-radius: 50px;
+  object-fit: cover;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.twitter-textbox{
+  vertical-align: middle;
+  width:200px;
+  padding:10px 15px;
+  border:none;
+  font-weight: bold;
+}
+
+.twitter-textbox:focus{
+  outline: none;
+}
+
+
+.tweet-btn{
+  background-color: rgb(10, 102, 194);
+  color: white;
+  cursor: pointer;
+  padding: 10px 16px;
+  border:none;
+  border-radius: 25px;
+  margin-left: 15px;
+}

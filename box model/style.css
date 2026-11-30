@@ -1,0 +1,41 @@
+button{
+  background-color: green;
+  color:white;
+  border:none;
+  padding:8px 15px 8px 15px;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  transition: padding 1s;
+  font-weight: bold;
+}
+
+a{
+  margin-left: 4px;
+  margin-right: 4px;
+  font-size:18px;
+}
+
+.stretch .stretch-btn:hover{
+  padding:18px 25px 18px 26px;
+}
+
+.shadow-btn{
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.shadow-btn:active{
+  margin-top: 3px;
+  margin-left: 3px;
+  box-shadow:none;
+}
+
+
+
+.together-btns button:hover{
+  padding-left: 28px;
+  padding-right: 28px;
+  margin-left: 0px;
+  margin-right:0px;
+}

@@ -1,0 +1,176 @@
+.tahoma-text{
+  font-family: 'Tahoma';
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.arial-container p{
+  font-family: 'Arial';
+  font-weight: bold;
+}
+
+.arial-black-text{
+  font-size:18px;
+}
+
+.arial-red-text{
+  font-style:italic;
+  color: red;
+}
+
+.verdana-container{
+  font-family: 'Verdana';
+  font-weight: bold;
+}
+
+.verdana-container p{
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.verdana-container .verdana-sub-title{
+  color: grey;
+  font-size: 12px;
+  margin-top:5px;
+  margin-bottom:18px;
+}
+
+.verdana-description{
+  width: 320px;
+}
+
+.get-started-btn{
+  margin-top: 20px;
+  background-color: green;
+  color:white;
+  border:none;
+  padding:5px 12px 5px 9px;
+  border-radius:5px;
+  cursor: pointer;
+}
+
+.arial-shop-container{
+  /* text-align: center; */
+  text-align: center;
+  border: 1px solid black;
+  width:320px;
+  font-family: 'Arial';
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.arial-shop-container .title{
+  font-size:22px;
+}
+
+.learn-more-btn{
+  color:blue;
+  cursor:pointer;
+}
+
+.macbook-container{
+  border: 1px solid black;
+  width: 320px;
+  text-align: center;
+}
+
+.macbook-container p{
+  font-family: 'Arial';
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.macbook-container .orange-text{
+  color: orange;
+  font-size: 10px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.macbook-container .product-name{
+  font-size: 18px;
+  margin-bottom:5px;
+}
+
+.macbook-container .product-subtitle{
+  font-size: 26px;
+  margin-bottom: 10px;
+  margin-bottom: 5px;
+}
+
+.macbook-container .product-price{
+  color:grey;
+  margin-bottom: 7px;
+}
+
+.macbook-container .product-btn{
+  background-color: blue;
+  color:white;
+  border:none;
+  cursor:pointer;
+  border-radius:6px;
+  padding: 5px 12px;
+  text-align: center;
+}
+
+.pricing-container{
+  border: 1px solid black;
+  width: 310px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  font-family: 'Arial';
+}
+
+.pricing-container p{
+  margin:0;
+}
+
+.pricing-container .price{
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.currency{
+  color:grey;
+  font-size:14px;
+}
+
+.pricing-container .green-text{
+  color: green;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.sub-text{
+  color: grey;
+  font-size: 14px;
+}
+
+.red-text{
+  color: red;
+}
+
+.freecodecamp-container{
+  border: 1px solid black;
+  font-family: 'Arial';
+}
+
+.freecodecamp-container .youtube-channel-name{
+  font-weight: bold;
+}
+
+.grey-text{
+  color:grey;
+}
+
+.freecodecamp-container .description{
+  width:500px;
+}
+
+.freecodecamp-container .blue-text{
+  color:skyblue;
+  cursor: pointer;
+}

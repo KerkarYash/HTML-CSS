@@ -1,0 +1,52 @@
+.container{
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  display: inline-block;
+  padding: 10px 12px;
+}
+
+.profile-container{
+  display: inline-block;
+  vertical-align: middle;
+  margin-right:10px;
+}
+
+.profile-container img{
+  width:50px;
+  border-radius: 50px;
+}
+
+.profile-info{
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 90px;
+}
+
+.container p{
+  margin-top: 0px;
+  margin-bottom: 2px;
+  font-family: 'Arial';
+  font-size: 14px;
+}
+
+.profile-info .person-name{
+  font-weight: bold;
+}
+
+.button-container{
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.title p, .sub-title p{
+  color:grey;
+}
+
+.follow-btn{
+  background-color: rgb(10, 102, 194);
+  color: white;
+  cursor: pointer;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 5px; 
+}

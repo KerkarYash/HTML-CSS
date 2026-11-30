@@ -1,0 +1,90 @@
+.shapes-container{
+  margin-bottom: 20px;
+}
+
+.square{
+  background-color: red;
+  width:50px; 
+  height: 50px;
+  display: inline-block;
+  margin-right:20px;
+}
+
+.circle{
+  background-color: green;
+  width:50px;
+  height:50px;
+  border-radius:50px;
+  display: inline-block;
+}
+
+.feedback-container{
+  font-family: 'Arial';
+  font-weight: bold;
+  border: 1px solid grey;
+  width: 300px;
+  height: 100px;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.youtube-container{
+  font-family: Arial;
+  background-color:rgb(83, 82, 82);
+  display: inline-block;
+  padding-left:10px;
+  padding-right:10px;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.youtube-container .title{
+  color: white;
+  font-size: 18px;
+}
+
+.youtube-container .sub-title{
+  width:330px;
+  color: grey;
+  font-size: 14px;
+}
+
+.profile-pic{
+  width: 50px; 
+  height: 50px; 
+  border:1px solid black;
+  border-radius: 50px;
+  object-fit: cover;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.twitter-container{
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+    display: inline-block;
+    padding:10px 15px;
+    border-radius:5px;
+}
+
+.twitter-textbox{
+  vertical-align: middle;
+  width:200px;
+  padding:10px 15px;
+  border:none;
+  font-weight: bold;
+}
+
+.twitter-textbox:focus{
+  outline: none;
+}
+
+
+.tweet-btn{
+  background-color: rgb(10, 102, 194);
+  color: white;
+  cursor: pointer;
+  padding: 10px 16px;
+  border:none;
+  border-radius: 25px;
+  margin-left: 15px;
+}

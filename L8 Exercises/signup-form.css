@@ -1,0 +1,49 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.signup-container{
+  /* border: 1px solid black; */
+  width: 300px;
+  height:150px;
+  padding-top: 16px;
+  padding-left: 16px;
+  
+  box-shadow: 2px 2px 18px rgba(0,0,0, 0.15);
+}
+
+.first-name, .last-name{
+  padding:10px 6px;
+  font-weight: bold;
+  border-radius: 5px;
+  border: none;
+  border: 1px solid grey;
+  width: 120px;
+}
+
+.email-input{
+  padding:10px 6px;
+  font-weight: bold;
+  border-radius: 5px;
+  border: none;
+  border: 1px solid grey;
+  margin-top: 10px;
+  display: block;
+  width: 260px;
+  margin-bottom: 10px;
+}
+
+button{
+  background-color: rgb(10, 102, 194);
+  color: white;
+  border: none;
+  padding: 10px 15px; 
+  width: 275px;
+  border-radius: 5px; 
+  cursor: pointer;
+  font-weight: bold;
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox</title>
+</head>
+<body>
+  <div style="
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;">
+    <div style="
+      background-color: lightblue;">div 1 text</div>
+    <div style="
+    background-color: lightpink;">div 2 <p>text</p></div>
+
+    <!--inside flexbox these divs doesn't behave like block elements anymore, they behave more like inline-block elements. It means they take as much only horizontal space needed. -->
+  </div>
+
+  <div style="
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;">
+    
+    <div style="
+    background-color: lightpink; flex: 1">flex: 1</div>
+
+    <div style="
+      background-color: lightblue; flex:2">flex: 2</div>
+
+      <div style="
+      background-color: lightpink; width: 100px;">100px</div>
+  </div>
+
+  <div style="
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    height:70px;
+    border: 1px solid black;
+    justify-content: center;">
+    
+    <div style="
+    background-color: lightpink; width: 100px">100px</div>
+
+    <div style="
+      background-color: lightblue; width: 100px">100px</div>
+
+      <div style="
+      background-color: lightpink; width: 100px;">100px</div>
+  </div>
+
+  <div style="
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    height:70px;
+    border: 1px solid black;
+    justify-content: space-between">
+
+    <!--space between: it spreads out elements  evenly across the horizontal space and makes sures that there is equal amount of space between each elements. -->
+    
+    <div style="
+    background-color: lightpink; width: 100px">100px</div>
+
+    <div style="
+      background-color: lightblue; width: 100px">100px</div>
+
+      <div style="
+      background-color: lightpink; width: 100px;">100px</div>
+  </div>
+
+  <div style="
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    height:70px;
+    border: 1px solid black;
+    justify-content: space-between;
+    align-items: center;">
+
+    <!--space between: it spreads out elements  evenly across the horizontal space and makes sures that there is equal amount of space between each elements. -->
+    
+    <div style="
+    background-color: lightpink; width: 100px">100px</div>
+
+    <div style="
+      background-color: lightblue; width: 100px">100px</div>
+
+      <div style="
+      background-color: lightpink; width: 100px;">100px</div>
+  </div>
+</body>
+</html>
