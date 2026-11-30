@@ -1,0 +1,23 @@
+.flexbox-container-1{
+  display: flex;
+}
+
+.flexbox-container-2{
+  margin-top: 10px;
+  display: flex;
+}
+
+.flexbox-container-3{
+  margin-top: 10px;
+  display:flex;
+  justify-content: space-between;
+}
+
+.flexbox-container-4{
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid grey;
+  height:50px;
+  align-items: center; /* default value is stretch */
+}

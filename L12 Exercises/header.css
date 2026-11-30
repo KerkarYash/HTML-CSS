@@ -1,0 +1,49 @@
+body{
+  margin: 0;
+}
+
+.header{
+  background-color: rgb(121, 82, 179);
+  font-family: 'Arial';
+  display: flex;
+  justify-content: space-between;
+  height: 60px;
+  align-items: center;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+.logo{
+  color: white;
+  font-weight: bold;
+}
+
+.input-container{
+  flex: 1;
+  max-width: 500px;
+}
+
+input{
+  padding:10px 15px;
+  width:100%;
+  border-radius: 25px;
+  border: none;
+  box-sizing: border-box; /* Keeps padding inside the 100% width */
+} 
+
+.input-container{
+  flex: 1;
+}
+
+button{
+  background-color: rgb(121, 82, 179);
+  color: white;
+  cursor: pointer;
+  border: none;
+  border: 1px solid white;
+  padding: 10px 12px;
+}
+
+.download-btn{
+  width: 100px;
+}
