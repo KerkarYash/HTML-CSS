@@ -1,0 +1,68 @@
+body{
+  font-family: Arial;
+  font-weight: bold;
+}
+
+img{
+  width: 40px;
+  height: 40px;
+  border: 1px solid black;
+  border-radius:20px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.twitter-container{
+  display: flex;
+  width: 450px;
+  padding: 10px 15px;
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+}
+
+.img-container{
+  width:70px;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.info-container{
+  flex: 1;
+}
+
+.info-container .description{
+  margin-bottom: 20px;
+}
+
+.info-container p{
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.username{
+  color: grey
+}
+
+.nested-flexbox{
+  display: flex;
+  height: 90px;
+  border: 1px solid rgb(192,192,192);
+  box-shadow: inset 1px 2px 3px rgba(0,0,0,0.13);
+  border-radius: 12px;
+}
+
+.video-preview{
+  background-color: rgb(222, 219, 219);
+  border-radius: 10px 0 0 10px;
+  width:104px;
+}
+
+.info-preview{
+  flex: 1;
+  margin-left: 10px;
+  margin-top:8px;
+}
+
+.info-preview .platform-name{
+  color: grey;
+}
+
