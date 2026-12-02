@@ -14,7 +14,7 @@
 </head>
 <body style="height:3000px;">
 
-  <div class="header">
+  <header class="header">
       <div class="left-section">
         <img class="hamburger-menu" src="icons/hamburger-menu.svg" alt="">
         <img class="youtube-logo" src="icons/youtube-logo.svg" alt="">
@@ -24,30 +24,67 @@
         <input class="search-bar" type="text" placeholder="Search...">
         <button class="search-button">
           <img class="search-icon" src="icons/search.svg" alt="">
+          <div class="tooltip">Search</div>
         </button>
         <button class="voice-search-button">
           <img class="voice-search-icon" src="icons/voice-search-icon.svg" alt="">
+            <div class="tooltip">Search with your voice</div>
         </button>
       </div>
 
       <div class="right-section">
-        <img class="upload-icon" src="icons/upload.svg" alt="">
-        <img class="youtube-apps-icon" src="icons/youtube-apps.svg" alt="">
+        <div class="upload-icon-container">
+          <img class="upload-icon" src="icons/upload.svg" alt="">
+          <div class="tooltip">Create</div>
+        </div>
+
+        <div class="youtube-apps-icon-container">
+          <img class="youtube-apps-icon" src="icons/youtube-apps.svg" alt="">
+          <div class="tooltip">YouTube Apps</div>
+        </div>
+
         <div class="notifications-icon-container">
           <img class="notifications-icon" src="icons/notifications.svg" alt="">
           <div class="notifications-count">3</div>
+          <div class="tooltip">Notifications</div>
         </div>
     
         <img class="current-user-picture" src="channel-pictures/my-channel.png" alt="">
       </div>
-
-      <div class="sidebar">Sidebar</div>
       
-  </div>
+  </header>
+
+        <nav class="sidebar">
+        <div class="sidebar-link">
+          <img src="icons/home.svg" alt="">
+          <div>Home</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/explore.svg" alt="">
+          <div>Explore</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/subscriptions.svg" alt="">
+          <div>Subscriptons</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/originals.svg" alt="">
+          <div>originals</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/youtube-music.svg" alt="">
+          <div>YouTube Music</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/library.svg" alt="">
+          <div>Library</div>
+        </div>
+      </nav>
+
   
 
-
-  <div class="video-grid">
+  <main>
+    <section class="video-grid">
   <div class="video-preview">
     
   <div class="thumbnail-row">
@@ -57,8 +94,19 @@
   </div>
 
   <div class="video-info-grid">
-    <div class="channel-picture">
+    <div class="channel-profile-picture">
       <img class="profile-picture" src="channel-pictures/channel-1.jpeg" alt="">
+
+      <!----->
+      <div class="channel-profile-container">
+        <img src="channel-pictures/channel-1.jpeg" alt="">
+      
+        <div class="channel-profile-info">
+          <p class="youtuber-name">Marques Brownlee </p>
+          <p class="subscribers-count">15M subscribers</p>
+        </div>
+
+      </div>
     </div>
 
     <div class="video-info">
@@ -185,7 +233,9 @@
   </div>
 
   </div>
-  </div>
+    </section>
+  </main>
+  
 
 
 

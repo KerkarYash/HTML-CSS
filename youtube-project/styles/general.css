@@ -1,12 +1,31 @@
-body{
-  margin:0;
-  padding-top: 80px;
-  padding-left: 80px;
-}
-
-
 p{
-  font-family: 'Roboto', Arial;
   margin-top: 0;
   margin-bottom: 0;
 }
+
+body{
+  /*This style below will be inherited.*/
+  font-family: Roboto, Arial;
+  margin:0;
+  padding-top: 80px;
+  padding-left: 96px;
+  padding-right: 24px;
+  background-color: rgb(248, 248, 248);
+}
+
+/*CSS specificity: generally if we set same styles on a particular element, the style which is more specific has higher priority and it will override the general style.
+
+Example if we set color: red in body and inside the website for a particular p tag if we set color grey using className, then here the grey color is more specific and has higher priority than the red color. */
+
+/*
+Semantic elements:
+<header></header>
+<nav></nav>
+
+they are same as <div>. but they have meaning to screen readers, search engines, and any other kind of devices such as robot who are reading our webpage.
+*/
+
+/*semantic elements: they are same as div, except they give special meaning, structure to our webpage, for search engines and screen readers. */
+
+
+
