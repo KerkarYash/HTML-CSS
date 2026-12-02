@@ -1,0 +1,62 @@
+body{
+  font-family: Arial;
+  height: 3009px;
+}
+
+img{
+  width: 40px;
+  border-radius: 20px;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.5);
+}
+
+.header p{
+  display: inline-block;
+}
+
+.profile-container{
+  margin-left: 60px;
+}
+
+.profile-pic{
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.name{
+  vertical-align: middle;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btns{
+  margin-right:50px;
+}
+
+button{
+  padding:6px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+}
+
+.add-friend-btn{
+  background-color: rgb(63, 139, 232);
+  color: white;
+}
+
+.message-btn{
+  font-weight: bold;
+  background-color:rgb(205, 204, 204);
+}

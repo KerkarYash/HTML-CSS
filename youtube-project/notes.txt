@@ -1,0 +1,3 @@
+position: static will always appear back of position fixed whenever we scroll
+
+but position absolute and relative if they are written under the position fixed, then they will always appear above the position fixed. 

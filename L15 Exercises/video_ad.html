@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video ad</title>
+  <link rel="stylesheet" href="video_ad.css">
+</head>
+<body>
+  <div class="container" id="ad-container">
+
+  <video controls>
+    <source src="your-video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+    <button onclick="closeAd()">X</button>
+
+    <div class="timestamp">0:29</div>
+  </div>
+
+  <script>
+    function closeAd(){
+      const ad_container = document.querySelector('#ad-container');
+      ad_container.style.display = 'none';
+    }
+  </script>
+</body>
+</html>
